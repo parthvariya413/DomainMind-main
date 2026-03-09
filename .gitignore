@@ -1,0 +1,27 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+venv/
+
+# VSCode settings
+.vscode
+
+# Data files
+data/raw
+data/doc_vectordb
+
+# Environment variables
+.env
+
+# Gradio files
+.gradio
+
+# Docs build
+docs/build
